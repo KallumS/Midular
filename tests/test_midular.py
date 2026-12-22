@@ -503,7 +503,7 @@ n = int(ip.g['md_nctl'])
 sl = sorted(int(ip.mem[C + i * S + F['C_SL']]) for i in range(n))
 _decl = [int(m.group(1)) for m in __import__('re').finditer(
     r'^slider(\d+):', open(JSFX).read(), __import__('re').M)]
-NO_CELL = {1, 57}             # Source File (own button) and Import Ticket (internal)
+NO_CELL = {1, 57, 58, 59}     # Source File (own button), Import Ticket (internal), Theme and Fades (Options)
 check('every panel slider has exactly one control', sl == sorted(set(_decl) - NO_CELL),
       'declared %d, controls %d' % (len(_decl), len(sl)))
 bad = [int(ip.mem[C + i * S + F['C_SL']]) for i in range(n)

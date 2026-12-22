@@ -150,6 +150,12 @@ Warp and Loop, Amp and Filter, Slice and Granular — hold the controls.
 * **Double-click** a knob to reset it to its default.
 * The mouse wheel nudges whatever is under the pointer.
 * Click the phrase name in the header to pick a `.txt` phrase from `Data/midular/`.
+* **Options → Theme**: the window in any of Kalibre's eleven colour themes:
+  Midnight Yellow (as it always was), Violet Lime, Crimson Night, Obsidian,
+  Porcelain (the light one), Cobalt Flare, Emerald Glow, Ember Gold,
+  Frostbite, Copper Tide and Plum Gold.
+* What a click changes in the window passes from how it was to how it is,
+  instead of jumping. **Fades** in the same menu turns them off.
 
 ## Notes on behaviour
 

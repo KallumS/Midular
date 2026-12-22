@@ -348,3 +348,14 @@ From an October 2026 review:
   renumber, reorder or re-range a slider. Render the window to check a longer
   label fits: Reverberator's `tools/build/gui` (ysfx) loads `Midular.jsfx`
   as is.
+
+## Themes and fades
+
+The window is drawn in one of eleven themes, chosen in Options → Theme, and
+what a click changes fades. The `kt_…` functions hold both. Colours stay
+written in the house scheme and are turned as they're set, so **every new
+colour goes through `md_col` or ends with `kt_turn()`**. `kt_begin()` starts a
+frame and `kt_end()` ends it; images 126 and 127 are theirs. New sliders go
+after Theme and Fades. `kt_host` set by the host (Kalibre) means it does both
+itself. The code is the same in the whole family: change it everywhere or
+nowhere.

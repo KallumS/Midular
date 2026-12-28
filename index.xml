@@ -39,6 +39,13 @@
         <source file="midular_engine.jsfx-inc">https://raw.githubusercontent.com/KallumS/Midular/c1cd19014179ff4db96aaf0dcc278ebbd8a9accd/midular_engine.jsfx-inc</source>
         <source file="midular_ui.jsfx-inc">https://raw.githubusercontent.com/KallumS/Midular/c1cd19014179ff4db96aaf0dcc278ebbd8a9accd/midular_ui.jsfx-inc</source>
       </version>
+      <version name="1.2" author="kallums" time="2026-12-28T16:34:46Z">
+        <changelog><![CDATA[Twenty-one themes to choose from: ten new, and the earlier ones further apart, each with its own colour of button. Every word still reads clearly in all of them.]]></changelog>
+        <source main="main">https://raw.githubusercontent.com/KallumS/Midular/ae6b81e9ea076cbdd9328cd7be5c1e74f6ed4f53/Midular.jsfx</source>
+        <source file="midular_core.jsfx-inc">https://raw.githubusercontent.com/KallumS/Midular/ae6b81e9ea076cbdd9328cd7be5c1e74f6ed4f53/midular_core.jsfx-inc</source>
+        <source file="midular_engine.jsfx-inc">https://raw.githubusercontent.com/KallumS/Midular/ae6b81e9ea076cbdd9328cd7be5c1e74f6ed4f53/midular_engine.jsfx-inc</source>
+        <source file="midular_ui.jsfx-inc">https://raw.githubusercontent.com/KallumS/Midular/ae6b81e9ea076cbdd9328cd7be5c1e74f6ed4f53/midular_ui.jsfx-inc</source>
+      </version>
       <metadata>
         <description><![CDATA[{\pard Midular\par
 A MIDI sampler. Load a MIDI phrase, map it across the keyboard, and shape it with a filter, an envelope, warping and looping - every stage works on notes, not audio.\par

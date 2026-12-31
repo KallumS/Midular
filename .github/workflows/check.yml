@@ -1,0 +1,28 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lua
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lua5.4
+      - name: Python's parts
+        run: |
+          pip install -q numpy pillow
+      - name: The plug-in
+        run: |
+          python3 tests/test_midular.py
+      - name: The importer
+        run: |
+          lua5.4 tests/test_import.lua
